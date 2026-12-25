@@ -4,7 +4,7 @@
 name = "startclean"
 summary = "Find and remove orphaned Windows Start Menu shortcuts with explicit review"
 install = """
-git clone https://github.com/P4suta/startclean.git
+git clone https://github.com/34dipity/startclean.git
 cd startclean
 mise trust mise.toml
 mise install go
@@ -17,4 +17,4 @@ license = "MIT OR Apache-2.0"
 
 [[consent]]
 contributor = "Yasunobu"
-evidence = "https://github.com/P4suta/startclean/commit/6f8de48ccd49f0dd417c7a59e256d69ef6424fbc"
+evidence = "https://github.com/34dipity/startclean/commit/6f8de48ccd49f0dd417c7a59e256d69ef6424fbc"

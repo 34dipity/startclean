@@ -5,7 +5,7 @@ Find and remove orphaned Windows Start Menu shortcuts with explicit review.
 ## Installation
 
 ```sh
-git clone https://github.com/P4suta/startclean.git
+git clone https://github.com/34dipity/startclean.git
 cd startclean
 mise trust mise.toml
 mise install go
