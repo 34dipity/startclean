@@ -11,7 +11,11 @@ pre-commit:
     lint:
       run: go run ./cmd/devtool lint
     test:
-      run: go run ./cmd/devtool test
+      run: >-
+        case ${OS:-} in
+        Windows_NT) go run ./cmd/devtool test ;;
+        *) go test -buildvcs=false -shuffle=on -count=1 ./cmd/devtool ./internal/tui && GOOS=windows go vet ./... ;;
+        esac
     reuse:
       run: go run ./cmd/devtool reuse
     secrets:
