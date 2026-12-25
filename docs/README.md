@@ -83,7 +83,7 @@ The `--color auto|always|never` option honors `NO_COLOR`.
 ## Development
 
 The product targets Windows x64 and arm64 and builds without CGO.
-The [mise configuration](https://github.com/P4suta/startclean/blob/main/mise.toml) pins the development tools, and its lockfile covers Linux x64 and both Windows architectures.
+The [mise configuration](https://github.com/34dipity/startclean/blob/main/mise.toml) pins the development tools, and its lockfile covers Linux x64 and both Windows architectures.
 The Go devtool implements the project commands; just and Lefthook provide thin entry points.
 
 ```powershell
@@ -115,7 +115,7 @@ For a downloaded release, verify its checksum and provenance with:
 ```powershell
 Get-FileHash .\startclean_*_Windows_x86_64.zip -Algorithm SHA256
 Get-Content .\checksums.txt
-gh attestation verify .\startclean_*_Windows_x86_64.zip --repo P4suta/startclean
+gh attestation verify .\startclean_*_Windows_x86_64.zip --repo 34dipity/startclean
 ```
 
 Attestations identify the producing repository workflow.
